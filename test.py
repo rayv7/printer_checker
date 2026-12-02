@@ -1,3 +1,7 @@
+"""
+Test area for testing functions and different logics
+Errase this file when done
+"""
 import printersList
 import time
 

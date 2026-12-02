@@ -23,3 +23,7 @@
 2026-11-18 12:01:32,862 - ERROR - Error connecting to printer at 192.168.90.104: [Errno 113] No route to host
 2026-11-18 12:01:38,094 - ERROR - Error connecting to printer at 192.168.93.226: [Errno 113] No route to host
 2026-11-18 12:01:42,159 - ERROR - Error connecting to printer at 192.168.93.214: [Errno 113] No route to host
+2026-11-20 08:05:07,020 - ERROR - Error connecting to printer at 192.168.93.248: [Errno 113] No route to host
+2026-11-20 08:05:11,734 - ERROR - Error connecting to printer at 192.168.90.104: [Errno 113] No route to host
+2026-11-20 08:05:16,811 - ERROR - Error connecting to printer at 192.168.93.226: [Errno 113] No route to host
+2026-11-20 08:05:20,876 - ERROR - Error connecting to printer at 192.168.93.214: [Errno 113] No route to host

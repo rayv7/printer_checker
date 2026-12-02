@@ -3,3 +3,4 @@ __pycache__/
 *.pyc
 /printer_checker.log
 /printersList.py
+.vscode/
